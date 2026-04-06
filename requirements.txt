@@ -1,0 +1,11 @@
+pyspark==3.3.0
+requests==2.31.0
+google-api-python-client==2.97.0
+pandas==2.0.3
+streamlit==1.27.0
+plotly==5.17.0
+pyhive==0.7.0
+thrift==0.16.0
+python-dotenv==1.0.0
+textblob==0.17.1
+vaderSentiment==3.3.2
